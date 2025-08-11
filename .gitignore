@@ -1,0 +1,61 @@
+# Compiled assembly files
+*.o
+*.obj
+
+# Executables
+basic
+basic_*
+gates_*
+working_basic*
+minimal*
+debug_*
+test_*
+final_*
+nasm_*
+proof
+quick_*
+
+# Build outputs  
+*.bin
+*.exe
+
+# Temporary files
+*.tmp
+*.temp
+
+# Test output files
+test_output.txt
+results.txt
+
+# Editor backup files
+*~
+*.bak
+*.swp
+*.swo
+.*.swp
+
+# IDE files
+.vscode/
+*.code-workspace
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Log files
+*.log
+
+# Core dumps
+core
+core.*
+
+# Backup files from the experimental process
+*_backup*
+*_old*
+
+# Keep the source files and documentation, exclude binaries and temps
